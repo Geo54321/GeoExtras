@@ -28,6 +28,7 @@ public class Magic {
         shield,
         horse,
         bow,
+        elytra,
         book
     }
 
@@ -195,6 +196,9 @@ public class Magic {
             case bow:
                 validMats.add(Material.BOW);
                 validMats.add(Material.CROSSBOW);
+                break;
+            case elytra:
+                validMats.add(Material.ELYTRA);
                 break;
             case book:
                 validMats.add(Material.BOOK);
