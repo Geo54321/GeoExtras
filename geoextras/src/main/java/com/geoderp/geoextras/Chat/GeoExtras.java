@@ -19,7 +19,10 @@ public class GeoExtras implements CommandExecutor {
     @Override
     public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
         if (sender.hasPermission("GeoExtras.commands.geoextras")) {
-            if (args[0].equals("reload")) {
+            if (args.length == 0) {
+                return false;
+            }
+            else if (args[0].equals("reload")) {
                 if (sender.hasPermission("GeoExtras.commands.geoextras.reload")) {
                     reloadConfig(sender);
                     fileWorker.reloadMessages();
@@ -27,6 +30,7 @@ public class GeoExtras implements CommandExecutor {
                 else {
                     sender.sendMessage("§cSorry but you do not have permission to reload the GeoExtras config.");
                 }
+                return true;
             }
         }
         return false;
