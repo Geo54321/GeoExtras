@@ -1,5 +1,5 @@
 
-# Current Supported Minecraft Version: 26.2
+# Current Supported Minecraft Version: 26.4.X
 
 ## GeoExtras
 This is a Minecraft Spigot plugin that adds features we use on the MCNSA community server. It can be used alongside my other plugin or standalone.
