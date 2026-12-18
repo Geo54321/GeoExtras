@@ -1,6 +1,6 @@
 main: com.geoderp.geoextras.Main
 name: GeoExtras
-version: 1.21.18
+version: 1.21.19
 author: GeoDerp
 api-version: 1.21
 description: All of the extra goodies for GeoPlugin
@@ -83,9 +83,6 @@ permissions:
     default: op
   GeoExtras.silly.mountTeleport:
     description: Allows usage of teleporting mounts
-    default: op
-  GeoExtras.silly.jankStep:
-    description: Jank as fuck step assist
     default: op
   GeoExtras.misc.elevators:
     description: Allows use of Lapis Elevators
@@ -175,7 +172,6 @@ permissions:
     default: op
     children:
       GeoExtras.silly.mountTeleport: true
-      GeoExtras.silly.jankStep: true
       GeoExtras.silly.explode: true
       GeoExtras.silly.elevators: true
   GeoExtras.magic.enchants.*:

@@ -85,7 +85,6 @@ public class Main extends JavaPlugin {
         // WIP Module
         if (getConfig().getBoolean("modules.soontm")) {
             getServer().getPluginManager().registerEvents(new MountTeleport(), this);
-            getServer().getPluginManager().registerEvents(new JankStep(), this);
         }
 
         // Disconnect Module
@@ -114,7 +113,7 @@ public class Main extends JavaPlugin {
         config.addDefault("modules.silly", true);
         config.addDefault("modules.enchantments", true);
         config.addDefault("modules.disconnect",true);
-        config.addDefault("modules.soontm", true);
+        config.addDefault("modules.soontm", false);
         config.addDefault("options.strong-magnet-range", 4);
         config.addDefault("options.weak-magnet-range", 2);
         config.addDefault("options.sneak-disable-magnet", true);

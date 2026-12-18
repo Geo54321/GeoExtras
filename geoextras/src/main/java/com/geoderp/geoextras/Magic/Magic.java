@@ -177,6 +177,7 @@ public class Magic {
                 validMats.add(Material.NETHERITE_CHESTPLATE);
                 validMats.add(Material.DIAMOND_CHESTPLATE);
                 validMats.add(Material.IRON_CHESTPLATE);
+                validMats.add(Material.ELYTRA);
                 break;
             case pants:
                 validMats.add(Material.NETHERITE_LEGGINGS);

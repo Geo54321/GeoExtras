@@ -225,7 +225,7 @@ When you break a block with an item with the enchantment it will also break all 
 The disconnect module will replace the disconnect message with a custom one from this plugin. By default the message will be:
 [.o/] playerName left the server.
 
-However you can enable the "disconnect-silly" option in the config to use any custom messages you want. Add any messages you want to the "disconnect-messages.txt" file in the config folder. Any "#" in the message will be replaced with the player's name. Then reboot the server or using the /geoextras reload command to update the list it pulls from.
+However you can enable the "disconnect-silly" option in the config to use any custom messages you want. Add any messages you want to the "disconnect-messages.txt" file in the config folder. Any "#" in the message will be replaced with the player's name. Then reboot the server or use the /geoextras reload command to update the list it pulls from.
 
 # All Permission Nodes as a Tree
 - GeoExtras.*
@@ -245,7 +245,7 @@ However you can enable the "disconnect-silly" option in the config to use any cu
     - GeoExtras.misc.*
         - GeoExtras.misc.elevators -- Allows usage of elevators
         - GeoExtras.misc.silk.silk -- Allows usage of silk spawners with silk touch
-        - GeoExtras.misc.silk.silk -- Allows usage of silk spawners without silk touch
+        - GeoExtras.misc.silk.nosilk -- Allows usage of silk spawners without silk touch
     - GeoExtras.farm.*
         - GeoExtras.farm.harvest -- Allows usage of right click harvest
         - GeoExtras.farm.frow -- Allows usage of the extra bonemeal growth
